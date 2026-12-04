@@ -80,7 +80,7 @@ Though the simulations.py file does generate a results.csv file that provides so
 on Pac-Bot AI's metrics. 
 
 ## Authors and Contributions
-   - Victor Vu (Task manager, worked on pacbot.py majority of the code, and applied the search algorithms to ghosts.)
+   - Victor Vu (Task manager, worked on pacbot.py integration and wrapped all of the aspects of the source code, and applied the search algorithms to ghosts.)
    - Chris Gomez (Worked on memory_tracker.py and functions of tracking metrics such draw_metrics and start_tracking.)
    - Jesus Fierro (Worked on displaying the grid, creation of the algorithms such as A*, BFs, and DFS, worked on simulations.py and created a function to open a text file and save the data.)
    - Guillermo Arman (In charge of presentation)
